@@ -23,3 +23,11 @@ If you need English documents, go HIRE!
 | グラフィックス | いい感じのグラフィックス       | 
 | RAM            | いい感じのRAM                  | 
 | ストレージ     | ちょっぴり余裕があるストレージ | 
+
+# 開発環境
+| 項目           | 条件                           | 
+| -------------- | ------------------------------ | 
+| OS             | Windows10    | 
+| CPU            | Core-i7 6700                  | 
+| グラフィックス | NVidia GeForce GTX 1060      | 
+| RAM            | 32GB               | 
